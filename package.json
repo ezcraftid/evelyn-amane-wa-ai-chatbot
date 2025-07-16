@@ -1,0 +1,16 @@
+{
+  "name": "evelyn-wa-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Evelyn Amane pakai OpenRouter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.0",
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7",
+    "qrcode-terminal": "^0.12.0",
+    "dotenv": "^16.3.1"
+  }
+}
